@@ -28,7 +28,7 @@ I turn complex, real-world data into decisions — through rigorous statistical 
 
 ---
 
-## 👋 About me
+##  About me
 
 I work at the intersection of **statistics, machine learning, and data storytelling**. My projects range from production-style predictive models to reproducible analyses of public economic data — each built to answer a real question, not just to show a technique.
 
@@ -41,7 +41,7 @@ Currently exploring natural language processing and practical LLM fine-tuning, w
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -69,7 +69,7 @@ Currently exploring natural language processing and practical LLM fine-tuning, w
 
 ---
 
-## 🚀 Selected work
+##  Selected work
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ Currently exploring natural language processing and practical LLM fine-tuning, w
 
 ---
 
-## 📫 Get in touch
+##  Get in touch
 
 I'm open to **Data Analyst, Data Scientist, Statistician, and AI Engineer** roles, as well as collaborative projects and data-driven research.
 
