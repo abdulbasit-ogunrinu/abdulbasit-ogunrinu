@@ -20,6 +20,7 @@ I turn complex, real-world data into decisions — through rigorous statistical 
 [![Email](https://img.shields.io/badge/Email-ogunrinubasit999a%40gmail.com-ea4335?style=flat-square&logo=gmail)](mailto:ogunrinubasit999a@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ogunrinu-abdulbasit)
 [![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x)](https://x.com/abdlbasit_ayomi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20site-000000?style=flat-square&logo=vercel&logoColor=white)](https://abdulbasit-portfolio-rho.vercel.app)
 
 </div>
 
@@ -84,6 +85,7 @@ Currently exploring natural language processing and practical LLM fine-tuning, w
 I'm open to **Data Analyst, Data Scientist, Statistician, and AI Engineer** roles, as well as collaborative projects and data-driven research.
 
 - **Email:** [ogunrinubasit999a@gmail.com](mailto:ogunrinubasit999a@gmail.com)
+- **Portfolio:** [abdulbasit-portfolio-rho.vercel.app](https://abdulbasit-portfolio-rho.vercel.app)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ogunrinu-abdulbasit)
 - **X / Twitter:** [@abdlbasit_ayomi](https://x.com/abdlbasit_ayomi)
 - **GitHub:** [abdulbasit-ogunrinu](https://github.com/abdulbasit-ogunrinu)
@@ -100,7 +102,7 @@ If you'd like to discuss a project or role, send me a message — I'm happy to t
            I turn data into decisions using Python, machine learning, statistics
            and interactive dashboards. Open to opportunities.
   Location: (add your city/country if you want it shown)
-  Website:  https://www.linkedin.com/in/ogunrinu-abdulbasit
+  Website:  https://abdulbasit-portfolio-rho.vercel.app
   Twitter:  abdlbasit_ayomi
 
   Pinned repos: keep the six featured above — they already tell a strong story.
