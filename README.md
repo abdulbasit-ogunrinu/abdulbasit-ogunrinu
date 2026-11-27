@@ -21,9 +21,6 @@ I turn complex, real-world data into decisions — through rigorous statistical 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ogunrinu-abdulbasit)
 [![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x)](https://x.com/abdlbasit_ayomi)
 
-[![Followers](https://img.shields.io/github/followers/abdulbasit-ogunrinu?style=for-the-badge&logo=github&label=followers)](https://github.com/abdulbasit-ogunrinu?tab=followers)
-[![Stars](https://img.shields.io/github/stars/abdulbasit-ogunrinu?style=for-the-badge&logo=github&label=stars)](https://github.com/abdulbasit-ogunrinu?tab=repositories)
-
 </div>
 
 ---
