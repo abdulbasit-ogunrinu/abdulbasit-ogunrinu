@@ -1,10 +1,9 @@
 <!--
   PROFILE README — setup notes (hidden when rendered on GitHub)
 
-  1. Create a PUBLIC repository named exactly: abdulbasit-ogunrinu
-  2. Copy this file into that repository as README.md.
-  3. Profile links are filled in; keep them up to date as they change.
-  4. Suggested GitHub profile bio is at the very bottom of this file.
+  This is the README for the public profile repository: abdulbasit-ogunrinu/abdulbasit-ogunrinu
+  Profile links are filled in; keep them up to date as they change.
+  Suggested GitHub profile bio is at the very bottom of this file.
 -->
 
 <div align="center">
@@ -104,7 +103,7 @@ If you'd like to discuss a project or role, send me a message — I'm happy to t
            I turn data into decisions using Python, machine learning, statistics
            and interactive dashboards. Open to opportunities.
   Location: (add your city/country if you want it shown)
-  Website:  (add your LinkedIn or portfolio URL once available)
+  Website:  https://www.linkedin.com/in/ogunrinu-abdulbasit
   Twitter:  abdlbasit_ayomi
 
   Pinned repos: keep the six featured above — they already tell a strong story.
